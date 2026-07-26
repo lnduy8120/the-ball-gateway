@@ -158,12 +158,25 @@ spring:
       client:
         provider:
           oidc:
-            issuer-uri: http://localhost:9080/realms/jhipster
+            issuer-uri: http://mark7:9080/realms/jhipster
         registration:
           oidc:
             client-id: web_app
             client-secret: web_app
             scope: openid, profile, email, offline_access # last one for refresh tokens
+
+  #  security:
+  #    oauth2:
+  #      client:
+  #        provider:
+  #          oidc:
+  #            issuer-uri: http://localhost:9080/realms/the-ball
+  #        registration:
+  #          oidc:
+  #            client-id: the-ball-api
+  #            client-secret: n9u7NycxggKRmqZg3V1OGpIn2Qis2NjZ
+  #            scope: openid, profile, email, offline_access # last one for refresh tokens
+
   task:
     execution:
       thread-name-prefix: gateway-task-
